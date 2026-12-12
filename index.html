@@ -63,6 +63,17 @@ section .sub{color:var(--muted);font-size:16.5px;max-width:760px;margin-bottom:3
 .pill-list{display:flex;flex-wrap:wrap;gap:10px}
 .pill{background:#fff;border:1px solid var(--line);border-radius:999px;padding:10px 18px;font-weight:600;font-size:14.5px;color:#334155}
 .pill b{color:var(--green)}
+/* gallery */
+.gallery{columns:3;column-gap:20px;margin-top:36px}
+.gallery figure{break-inside:avoid;margin:0 0 20px;background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden;box-shadow:0 2px 10px rgba(2,6,23,.04);text-align:center}
+.gallery img{display:block;margin:0 auto;max-width:100%;height:auto}
+.gallery figcaption{padding:12px 16px;font-size:14px;color:#475569;font-weight:600}
+@media(max-width:860px){.gallery{columns:2}}
+@media(max-width:560px){.gallery{columns:1}}
+/* showcase */
+.showcase-video{max-width:520px;margin:0 auto;text-align:center}
+.showcase-video video{display:block;width:100%;height:auto;border-radius:16px;border:1px solid var(--line);background:#000;box-shadow:0 2px 10px rgba(2,6,23,.06)}
+.showcase-video figcaption{padding:12px 16px 0;font-size:14px;color:#475569;font-weight:600}
 .plan-card{background:linear-gradient(135deg,#0b2545,#1d4ed8);color:#fff;border-radius:16px;padding:28px}
 .plan-card h3{font-size:20px;margin-bottom:8px}
 .plan-card p{color:#dbeafe;font-size:15px}
@@ -113,6 +124,7 @@ footer .container{display:flex;justify-content:space-between;gap:16px;flex-wrap:
     <nav>
       <a href="#about" data-i18n="nav_about">About</a>
       <a href="#products" data-i18n="nav_products">Products</a>
+      <a href="#showcase" data-i18n="nav_showcase">Showcase</a>
       <a href="#plan" data-i18n="nav_plan">2027 Plan</a>
       <a href="#services" data-i18n="nav_services">Services</a>
       <a href="#partners" data-i18n="nav_partners">Partners</a>
@@ -194,6 +206,40 @@ footer .container{display:flex;justify-content:space-between;gap:16px;flex-wrap:
         <span class="pill"><b>✓</b> <span data-i18n="val2">Lower electricity costs</span></span>
         <span class="pill"><b>✓</b> <span data-i18n="val3">Rapid deployment</span></span>
       </div>
+    </div>
+  </div>
+</section>
+
+<section id="showcase">
+  <div class="container">
+    <h2 data-i18n="showcase_h">Projects &amp; Products</h2>
+    <p class="sub" data-i18n="showcase_sub">Solar power plants, energy storage equipment, production and warehousing — in photos and video.</p>
+    <figure class="showcase-video">
+      <video controls preload="none" poster="images/video-poster.jpg" playsinline>
+        <source src="images/warehouse-tour.mp4" type="video/mp4">
+      </video>
+      <figcaption data-i18n="video_cap">Warehouse &amp; shipment</figcaption>
+    </figure>
+    <div class="gallery">
+      <figure><img src="images/rooftop-solar.jpg" alt="Rooftop solar power plant" loading="lazy"><figcaption data-i18n="gal1">Rooftop solar power plant</figcaption></figure>
+      <figure><img src="images/residential-rooftop-solar.jpg" alt="Residential rooftop solar" loading="lazy"><figcaption data-i18n="gal2">Residential rooftop solar</figcaption></figure>
+      <figure><img src="images/solar-carport.jpg" alt="Solar carport" loading="lazy"><figcaption data-i18n="gal3">Solar carport</figcaption></figure>
+      <figure><img src="images/factory-rooftop-solar.jpg" alt="Factory rooftop solar" loading="lazy"><figcaption data-i18n="gal4">Factory rooftop solar</figcaption></figure>
+      <figure><img src="images/storage-container.jpg" alt="Containerized energy storage" loading="lazy"><figcaption data-i18n="gal5">Containerized energy storage</figcaption></figure>
+      <figure><img src="images/storage-testing.jpg" alt="Energy storage commissioning" loading="lazy"><figcaption data-i18n="gal6">Energy storage commissioning</figcaption></figure>
+      <figure><img src="images/battery-cabinets.jpg" alt="Battery cabinets" loading="lazy"><figcaption data-i18n="gal7">Battery cabinets</figcaption></figure>
+      <figure><img src="images/storage-racks.jpg" alt="Energy storage racks" loading="lazy"><figcaption data-i18n="gal8">Energy storage racks</figcaption></figure>
+      <figure><img src="images/storage-shipment.jpg" alt="Energy storage ready for shipment" loading="lazy"><figcaption data-i18n="gal9">Energy storage ready for shipment</figcaption></figure>
+      <figure><img src="images/production-line.jpg" alt="Module production line" loading="lazy"><figcaption data-i18n="gal10">Module production line</figcaption></figure>
+      <figure><img src="images/module-on-line.jpg" alt="Modules on the production line" loading="lazy"><figcaption data-i18n="gal11">Modules on the production line</figcaption></figure>
+      <figure><img src="images/stringer-machine.jpg" alt="Stringer machine" loading="lazy"><figcaption data-i18n="gal12">Stringer machine</figcaption></figure>
+      <figure><img src="images/workshop.jpg" alt="Production workshop" loading="lazy"><figcaption data-i18n="gal13">Production workshop</figcaption></figure>
+      <figure><img src="images/quality-inspection.jpg" alt="Quality inspection" loading="lazy"><figcaption data-i18n="gal14">Quality inspection</figcaption></figure>
+      <figure><img src="images/warehouse.jpg" alt="Finished-goods warehouse" loading="lazy"><figcaption data-i18n="gal15">Finished-goods warehouse</figcaption></figure>
+      <figure><img src="images/solar-modules.jpg" alt="Solar modules" loading="lazy"><figcaption data-i18n="gal16">Solar modules</figcaption></figure>
+      <figure><img src="images/solar-module.jpg" alt="Solar module" loading="lazy"><figcaption data-i18n="gal17">Solar module</figcaption></figure>
+      <figure><img src="images/packed-modules.jpg" alt="Packed modules ready for shipment" loading="lazy"><figcaption data-i18n="gal18">Packed modules ready for shipment</figcaption></figure>
+      <figure><img src="images/energy-storage.jpg" alt="Energy storage system" loading="lazy"><figcaption data-i18n="gal19">Energy storage system</figcaption></figure>
     </div>
   </div>
 </section>
@@ -293,7 +339,7 @@ footer .container{display:flex;justify-content:space-between;gap:16px;flex-wrap:
 <script>
 const I18N = {
 uk:{label:"Українська",dir:"ltr",strings:{
-logo_sub:"Сонячна енергетика та зберігання енергії",nav_about:"Про нас",nav_products:"Продукція",nav_plan:"План 2027",nav_services:"Сервіс",nav_partners:"Партнери",nav_contact:"Контакти",
+logo_sub:"Сонячна енергетика та зберігання енергії",nav_about:"Про нас",nav_products:"Продукція",nav_showcase:"Галерея",nav_plan:"План 2027",nav_services:"Сервіс",nav_partners:"Партнери",nav_contact:"Контакти",
 hero_title:"Сонячні модулі та системи накопичення енергії",hero_sub:"Інтегровані рішення для сонячної енергетики та зберігання енергії в Україні",cta_products:"Наша продукція",cta_contact:"Зв'язатися з нами",
 hero_meta1:"📍 Київ · Одеса · вся Україна",hero_meta2:"🏭 Місцеве виробництво — заплановано на 2027 рік",
 about_h:"Про компанію",about_sub:"Зареєстрована в Україні компанія, що забезпечує міста та підприємства надійною сонячною енергією та накопиченням енергії.",
@@ -317,12 +363,12 @@ serv3_h:"Гарантійне обслуговування",serv3_p:"Гаран�
 serv4_h:"Технічна підтримка",serv4_p:"Постійне обслуговування та моніторинг, щоб системи працювали безперебійно.",
 serv5_h:"Постачання запчастин",serv5_p:"Запчастини на місцевому складі — через наш флагманський магазин і склад.",
 serv6_h:"Флагманський магазин + склад",serv6_p:"Сервіс базується на нашому флагманському магазині та місцевому складі в Київській області.",
-partners_h:"Шукаємо місцевих партнерів",partners_p:"Ми шукаємо місцевих партнерів в Україні — дистриб'юторів, інсталяторів, інженерних партнерів та власників проєктів. Разом принесемо надійну сонячну енергетику та накопичення енергії містам і підприємствам України. Якщо ви зацікавлені у співпраці, зв'яжіться з нами.",contact_h:"Зв'яжіться з нами",contact_sub:"З питань щодо сонячних модулів, систем накопичення енергії чи EPC-проєктів пишіть нам — відповідаємо українською або англійською.",
+showcase_h:"Проєкти та продукція",showcase_sub:"Сонячні електростанції, обладнання для накопичення енергії, виробництво та склад — на фото та відео.",video_cap:"Склад і відвантаження",gal1:"Дахова сонячна електростанція",gal2:"Сонячні панелі на дахах житлових будинків",gal3:"Сонячний навіс для авто",gal4:"Сонячні панелі на даху заводу",gal5:"Контейнерна система накопичення енергії",gal6:"Налагодження обладнання накопичення енергії",gal7:"Акумуляторні шафи",gal8:"Стійки накопичення енергії",gal9:"Обладнання накопичення енергії готове до відправлення",gal10:"Виробнича лінія модулів",gal11:"Модулі на виробничій лінії",gal12:"Обладнання для зварювання",gal13:"Виробничий цех",gal14:"Контроль якості",gal15:"Склад готової продукції",gal16:"Сонячні модулі",gal17:"Сонячний модуль",gal18:"Запаковані модулі, готові до відправлення",gal19:"Система накопичення енергії",partners_h:"Шукаємо місцевих партнерів",partners_p:"Ми шукаємо місцевих партнерів в Україні — дистриб'юторів, інсталяторів, інженерних партнерів та власників проєктів. Разом принесемо надійну сонячну енергетику та накопичення енергії містам і підприємствам України. Якщо ви зацікавлені у співпраці, зв'яжіться з нами.",contact_h:"Зв'яжіться з нами",contact_sub:"З питань щодо сонячних модулів, систем накопичення енергії чи EPC-проєктів пишіть нам — відповідаємо українською або англійською.",
 c1_l:"Генеральний директор / CEO",c1_p:"ТОВ «Європейська торговельна компанія „Ляньжуйсінь”»",c2_l:"Електронна пошта",c2_p:"Найшвидший спосіб зв'язатися з нами.",c3_l:"Телефон",c3_p:"Телефонуйте або пишіть нам.",c4_l:"Месенджери",c4_p:"Доступні за запитом — спочатку напишіть на пошту.",
 foot_r:"Усі права захищено."
 }},
 en:{label:"English",dir:"ltr",strings:{
-logo_sub:"Solar & Energy Storage",nav_about:"About",nav_products:"Products",nav_plan:"2027 Plan",nav_services:"Services",nav_partners:"Partners",nav_contact:"Contact",
+logo_sub:"Solar & Energy Storage",nav_about:"About",nav_products:"Products",nav_showcase:"Showcase",nav_plan:"2027 Plan",nav_services:"Services",nav_partners:"Partners",nav_contact:"Contact",
 hero_title:"Solar Modules & Energy Storage Systems",hero_sub:"Integrated photovoltaic and energy storage solutions for Ukraine",cta_products:"Our products",cta_contact:"Contact us",
 hero_meta1:"📍 Kyiv · Odesa · All of Ukraine",hero_meta2:"🏭 Local production — planned for 2027",
 about_h:"About the company",about_sub:"A Ukraine-registered company bringing reliable solar power and energy storage to Ukrainian cities and businesses.",
@@ -346,12 +392,12 @@ serv3_h:"Warranty service",serv3_p:"Warranty support for modules, inverters and 
 serv4_h:"Maintenance support",serv4_p:"Ongoing maintenance and monitoring support to keep systems running.",
 serv5_h:"Spare parts supply",serv5_p:"Spare parts stocked locally, through our flagship store and warehouse.",
 serv6_h:"Flagship store + warehouse",serv6_p:"Service is anchored at our flagship store and local warehouse in the Kyiv region.",
-partners_h:"Looking for local partners",partners_p:"We are looking for local partners in Ukraine — distributors, installers, engineering partners and project owners. Together, let's bring reliable solar power and energy storage to Ukrainian cities and businesses. If you are interested in working with us, please get in touch.",contact_h:"Contact us",contact_sub:"For enquiries about solar modules, energy storage systems or EPC projects, write to us — we reply in Ukrainian or English.",
+showcase_h:"Projects & Products",showcase_sub:"Solar power plants, energy storage equipment, production and warehousing — in photos and video.",video_cap:"Warehouse & shipment",gal1:"Rooftop solar power plant",gal2:"Residential rooftop solar",gal3:"Solar carport",gal4:"Factory rooftop solar",gal5:"Containerized energy storage",gal6:"Energy storage commissioning",gal7:"Battery cabinets",gal8:"Energy storage racks",gal9:"Energy storage ready for shipment",gal10:"Module production line",gal11:"Modules on the production line",gal12:"Stringer machine",gal13:"Production workshop",gal14:"Quality inspection",gal15:"Finished-goods warehouse",gal16:"Solar modules",gal17:"Solar module",gal18:"Packed modules ready for shipment",gal19:"Energy storage system",partners_h:"Looking for local partners",partners_p:"We are looking for local partners in Ukraine — distributors, installers, engineering partners and project owners. Together, let's bring reliable solar power and energy storage to Ukrainian cities and businesses. If you are interested in working with us, please get in touch.",contact_h:"Contact us",contact_sub:"For enquiries about solar modules, energy storage systems or EPC projects, write to us — we reply in Ukrainian or English.",
 c1_l:"General Manager / CEO",c1_p:"Lianruixin Eurotrade Co., Ltd.",c2_l:"Email",c2_p:"The fastest way to reach us.",c3_l:"Phone",c3_p:"Call or message us.",c4_l:"Messaging",c4_p:"Available on request — write by email first.",
 foot_r:"All rights reserved."
 }},
 zh:{label:"中文",dir:"ltr",strings:{
-logo_sub:"光伏与储能",nav_about:"关于我们",nav_products:"产品",nav_plan:"2027 规划",nav_services:"服务",nav_partners:"合作伙伴",nav_contact:"联系我们",
+logo_sub:"光伏与储能",nav_about:"关于我们",nav_products:"产品",nav_showcase:"展示",nav_plan:"2027 规划",nav_services:"服务",nav_partners:"合作伙伴",nav_contact:"联系我们",
 hero_title:"光伏组件与储能系统",hero_sub:"为乌克兰提供光伏与储能一体化解决方案",cta_products:"我们的产品",cta_contact:"联系我们",
 hero_meta1:"📍 基辅 · 敖德萨 · 乌克兰全境",hero_meta2:"🏭 本地生产——2027 年规划中",
 about_h:"关于公司",about_sub:"一家在乌克兰注册的公司，为乌克兰各城市与企业带来可靠的光伏电力与储能。",
@@ -375,12 +421,12 @@ serv3_h:"质保服务",serv3_p:"为所供组件、逆变器与电池系统提供
 serv4_h:"维护支持",serv4_p:"持续的维护与监控支持，保障系统稳定运行。",
 serv5_h:"备件供应",serv5_p:"备件本地备货，通过旗舰店与仓库供应。",
 serv6_h:"旗舰店 + 仓库",serv6_p:"服务依托基辅地区的旗舰店与本地仓库。",
-partners_h:"寻找本地合作伙伴",partners_p:"我们正在寻找乌克兰本地合作伙伴——经销商、安装商、工程伙伴和项目业主。一起把可靠的光伏与储能带到乌克兰的城市和企业。有意合作，欢迎联系我们。",contact_h:"联系我们",contact_sub:"咨询光伏组件、储能系统或 EPC 项目，请写信给我们——我们用乌克兰语或英语回复。",
+showcase_h:"项目与产品展示",showcase_sub:"光伏电站、储能设备与生产仓储实拍。",video_cap:"仓储与出货实拍",gal1:"屋顶光伏电站",gal2:"住宅屋顶光伏",gal3:"光伏车棚",gal4:"工厂屋顶光伏",gal5:"储能集装箱",gal6:"储能设备调试",gal7:"储能电池柜",gal8:"储能机柜",gal9:"储能设备出货",gal10:"组件生产线",gal11:"产线上的组件",gal12:"串焊设备",gal13:"生产车间",gal14:"质量检测",gal15:"成品仓库",gal16:"光伏组件",gal17:"光伏组件",gal18:"打包待发的组件",gal19:"储能系统",partners_h:"寻找本地合作伙伴",partners_p:"我们正在寻找乌克兰本地合作伙伴——经销商、安装商、工程伙伴和项目业主。一起把可靠的光伏与储能带到乌克兰的城市和企业。有意合作，欢迎联系我们。",contact_h:"联系我们",contact_sub:"咨询光伏组件、储能系统或 EPC 项目，请写信给我们——我们用乌克兰语或英语回复。",
 c1_l:"总经理 / CEO",c1_p:"联锐鑫（欧贸）有限责任公司",c2_l:"邮箱",c2_p:"联系我们最快的方式。",c3_l:"电话",c3_p:"欢迎来电或留言。",c4_l:"即时通讯",c4_p:"可按需提供——请先发邮件联系。",
 foot_r:"版权所有。"
 }},
 es:{label:"Español",dir:"ltr",strings:{
-logo_sub:"Energía solar y almacenamiento",nav_about:"Nosotros",nav_products:"Productos",nav_plan:"Plan 2027",nav_services:"Servicios",nav_partners:"Socios",nav_contact:"Contacto",
+logo_sub:"Energía solar y almacenamiento",nav_about:"Nosotros",nav_products:"Productos",nav_showcase:"Galería",nav_plan:"Plan 2027",nav_services:"Servicios",nav_partners:"Socios",nav_contact:"Contacto",
 hero_title:"Módulos solares y sistemas de almacenamiento de energía",hero_sub:"Soluciones integradas de energía fotovoltaica y almacenamiento para Ucrania",cta_products:"Nuestros productos",cta_contact:"Contáctenos",
 hero_meta1:"📍 Kyiv · Odesa · Toda Ucrania",hero_meta2:"🏭 Producción local — prevista para 2027",
 about_h:"Sobre la empresa",about_sub:"Una empresa registrada en Ucrania que lleva energía solar fiable y almacenamiento a las ciudades y empresas ucranianas.",
@@ -404,12 +450,12 @@ serv3_h:"Servicio de garantía",serv3_p:"Soporte de garantía para los módulos,
 serv4_h:"Soporte de mantenimiento",serv4_p:"Mantenimiento continuo y soporte de monitoreo para que los sistemas sigan funcionando.",
 serv5_h:"Suministro de repuestos",serv5_p:"Repuestos almacenados localmente, a través de nuestra tienda insignia y almacén.",
 serv6_h:"Tienda insignia + almacén",serv6_p:"El servicio se apoya en nuestra tienda insignia y almacén local en la región de Kyiv.",
-partners_h:"Buscamos socios locales",partners_p:"Buscamos socios locales en Ucrania: distribuidores, instaladores, socios de ingeniería y propietarios de proyectos. Juntos llevaremos energía solar y almacenamiento fiables a las ciudades y empresas de Ucrania. Si le interesa colaborar con nosotros, póngase en contacto.",contact_h:"Contáctenos",contact_sub:"Para consultas sobre módulos solares, sistemas de almacenamiento o proyectos EPC, escríbanos; respondemos en ucraniano o inglés.",
+showcase_h:"Proyectos y productos",showcase_sub:"Plantas solares, equipos de almacenamiento, producción y almacén, en fotos y video.",video_cap:"Almacén y envíos",gal1:"Planta solar en tejado",gal2:"Solar en tejados residenciales",gal3:"Marquesina solar para coches",gal4:"Solar en tejado de fábrica",gal5:"Almacenamiento en contenedor",gal6:"Puesta en marcha de almacenamiento",gal7:"Armarios de baterías",gal8:"Racks de almacenamiento de energía",gal9:"Almacenamiento listo para envío",gal10:"Línea de producción de módulos",gal11:"Módulos en la línea de producción",gal12:"Equipo de soldadura",gal13:"Taller de producción",gal14:"Control de calidad",gal15:"Almacén de productos terminados",gal16:"Módulos solares",gal17:"Módulo solar",gal18:"Módulos embalados listos para envío",gal19:"Sistema de almacenamiento de energía",partners_h:"Buscamos socios locales",partners_p:"Buscamos socios locales en Ucrania: distribuidores, instaladores, socios de ingeniería y propietarios de proyectos. Juntos llevaremos energía solar y almacenamiento fiables a las ciudades y empresas de Ucrania. Si le interesa colaborar con nosotros, póngase en contacto.",contact_h:"Contáctenos",contact_sub:"Para consultas sobre módulos solares, sistemas de almacenamiento o proyectos EPC, escríbanos; respondemos en ucraniano o inglés.",
 c1_l:"Director General / CEO",c1_p:"Lianruixin Eurotrade Co., Ltd.",c2_l:"Correo",c2_p:"La forma más rápida de contactarnos.",c3_l:"Teléfono",c3_p:"Llámenos o escríbanos.",c4_l:"Mensajería",c4_p:"Disponible a pedido; escriba primero por correo.",
 foot_r:"Todos los derechos reservados."
 }},
 de:{label:"Deutsch",dir:"ltr",strings:{
-logo_sub:"Solar & Energiespeicher",nav_about:"Über uns",nav_products:"Produkte",nav_plan:"Plan 2027",nav_services:"Service",nav_partners:"Partner",nav_contact:"Kontakt",
+logo_sub:"Solar & Energiespeicher",nav_about:"Über uns",nav_products:"Produkte",nav_showcase:"Galerie",nav_plan:"Plan 2027",nav_services:"Service",nav_partners:"Partner",nav_contact:"Kontakt",
 hero_title:"Solarmodule und Energiespeichersysteme",hero_sub:"Integrierte Photovoltaik- und Energiespeicherlösungen für die Ukraine",cta_products:"Unsere Produkte",cta_contact:"Kontakt aufnehmen",
 hero_meta1:"📍 Kyiv · Odesa · Ganze Ukraine",hero_meta2:"🏭 Lokale Produktion — geplant für 2027",
 about_h:"Über das Unternehmen",about_sub:"Ein in der Ukraine registriertes Unternehmen, das zuverlässige Solarenergie und Speicherung in ukrainische Städte und Unternehmen bringt.",
@@ -433,12 +479,12 @@ serv3_h:"Garantieservice",serv3_p:"Garantiesupport für Module, Wechselrichter u
 serv4_h:"Wartungsunterstützung",serv4_p:"Laufende Wartung und Monitoring, damit die Systeme zuverlässig laufen.",
 serv5_h:"Ersatzteilversorgung",serv5_p:"Ersatzteile vor Ort gelagert — über unseren Flagship-Store und unser Lager.",
 serv6_h:"Flagship-Store + Lager",serv6_p:"Der Service stützt sich auf unseren Flagship-Store und unser lokales Lager in der Region Kyiv.",
-partners_h:"Lokale Partner gesucht",partners_p:"Wir suchen lokale Partner in der Ukraine — Vertriebspartner, Installateure, Engineering-Partner und Projektinhaber. Gemeinsam bringen wir zuverlässige Solarenergie und Energiespeicher in ukrainische Städte und Unternehmen. Wenn Sie an einer Zusammenarbeit interessiert sind, kontaktieren Sie uns.",contact_h:"Kontakt",contact_sub:"Bei Anfragen zu Solarmodulen, Energiespeichersystemen oder EPC-Projekten schreiben Sie uns — wir antworten auf Ukrainisch oder Englisch.",
+showcase_h:"Projekte & Produkte",showcase_sub:"Solarkraftwerke, Energiespeicher, Produktion und Lager — in Fotos und Video.",video_cap:"Lager & Versand",gal1:"Dach-Solarkraftwerk",gal2:"Solar auf Wohnhausdächern",gal3:"Solar-Carport",gal4:"Solar auf Fabrikdach",gal5:"Container-Energiespeicher",gal6:"Inbetriebnahme von Energiespeichern",gal7:"Batterieschränke",gal8:"Energiespeicher-Schränke",gal9:"Energiespeicher versandbereit",gal10:"Modul-Produktionslinie",gal11:"Module auf der Produktionslinie",gal12:"Stringer-Anlage",gal13:"Produktionshalle",gal14:"Qualitätsprüfung",gal15:"Lager für Fertigwaren",gal16:"Solarmodule",gal17:"Solarmodul",gal18:"Verpackte Module, versandbereit",gal19:"Energiespeichersystem",partners_h:"Lokale Partner gesucht",partners_p:"Wir suchen lokale Partner in der Ukraine — Vertriebspartner, Installateure, Engineering-Partner und Projektinhaber. Gemeinsam bringen wir zuverlässige Solarenergie und Energiespeicher in ukrainische Städte und Unternehmen. Wenn Sie an einer Zusammenarbeit interessiert sind, kontaktieren Sie uns.",contact_h:"Kontakt",contact_sub:"Bei Anfragen zu Solarmodulen, Energiespeichersystemen oder EPC-Projekten schreiben Sie uns — wir antworten auf Ukrainisch oder Englisch.",
 c1_l:"Geschäftsführer / CEO",c1_p:"Lianruixin Eurotrade Co., Ltd.",c2_l:"E-Mail",c2_p:"Der schnellste Weg, uns zu erreichen.",c3_l:"Telefon",c3_p:"Rufen Sie uns an oder schreiben Sie uns.",c4_l:"Messenger",c4_p:"Auf Anfrage verfügbar — bitte zuerst per E-Mail schreiben.",
 foot_r:"Alle Rechte vorbehalten."
 }},
 fr:{label:"Français",dir:"ltr",strings:{
-logo_sub:"Solaire et stockage d'énergie",nav_about:"À propos",nav_products:"Produits",nav_plan:"Plan 2027",nav_services:"Services",nav_partners:"Partenaires",nav_contact:"Contact",
+logo_sub:"Solaire et stockage d'énergie",nav_about:"À propos",nav_products:"Produits",nav_showcase:"Galerie",nav_plan:"Plan 2027",nav_services:"Services",nav_partners:"Partenaires",nav_contact:"Contact",
 hero_title:"Modules solaires et systèmes de stockage d'énergie",hero_sub:"Solutions intégrées photovoltaïques et de stockage d'énergie pour l'Ukraine",cta_products:"Nos produits",cta_contact:"Nous contacter",
 hero_meta1:"📍 Kyiv · Odesa · Toute l'Ukraine",hero_meta2:"🏭 Production locale — prévue pour 2027",
 about_h:"À propos de l'entreprise",about_sub:"Une entreprise enregistrée en Ukraine qui apporte une énergie solaire fiable et du stockage aux villes et aux entreprises ukrainiennes.",
@@ -462,12 +508,12 @@ serv3_h:"Service de garantie",serv3_p:"Support de garantie pour les modules, ond
 serv4_h:"Support de maintenance",serv4_p:"Maintenance continue et suivi pour assurer le bon fonctionnement des systèmes.",
 serv5_h:"Fourniture de pièces de rechange",serv5_p:"Pièces de rechange stockées localement, via notre magasin phare et notre entrepôt.",
 serv6_h:"Magasin phare + entrepôt",serv6_p:"Le service s'appuie sur notre magasin phare et notre entrepôt local dans la région de Kyiv.",
-partners_h:"À la recherche de partenaires locaux",partners_p:"Nous recherchons des partenaires locaux en Ukraine : distributeurs, installateurs, partenaires d'ingénierie et porteurs de projets. Ensemble, apportons une énergie solaire et un stockage fiables aux villes et aux entreprises ukrainiennes. Si vous souhaitez collaborer avec nous, contactez-nous.",contact_h:"Contactez-nous",contact_sub:"Pour toute demande sur les modules solaires, les systèmes de stockage ou les projets EPC, écrivez-nous — nous répondons en ukrainien ou en anglais.",
+showcase_h:"Projets et produits",showcase_sub:"Centrales solaires, équipements de stockage, production et entrepôt — en photos et en vidéo.",video_cap:"Entrepôt et expédition",gal1:"Centrale solaire en toiture",gal2:"Solaire sur toits résidentiels",gal3:"Ombrière solaire",gal4:"Solaire sur toit d’usine",gal5:"Stockage d’énergie en conteneur",gal6:"Mise en service du stockage",gal7:"Armoires de batteries",gal8:"Baies de stockage d’énergie",gal9:"Stockage d’énergie prêt à l’expédition",gal10:"Ligne de production de modules",gal11:"Modules sur la ligne de production",gal12:"Équipement de soudage",gal13:"Atelier de production",gal14:"Contrôle qualité",gal15:"Entrepôt de produits finis",gal16:"Modules solaires",gal17:"Module solaire",gal18:"Modules emballés, prêts à l'expédition",gal19:"Système de stockage d'énergie",partners_h:"À la recherche de partenaires locaux",partners_p:"Nous recherchons des partenaires locaux en Ukraine : distributeurs, installateurs, partenaires d'ingénierie et porteurs de projets. Ensemble, apportons une énergie solaire et un stockage fiables aux villes et aux entreprises ukrainiennes. Si vous souhaitez collaborer avec nous, contactez-nous.",contact_h:"Contactez-nous",contact_sub:"Pour toute demande sur les modules solaires, les systèmes de stockage ou les projets EPC, écrivez-nous — nous répondons en ukrainien ou en anglais.",
 c1_l:"Directeur général / PDG",c1_p:"Lianruixin Eurotrade Co., Ltd.",c2_l:"E-mail",c2_p:"Le moyen le plus rapide de nous joindre.",c3_l:"Téléphone",c3_p:"Appelez-nous ou écrivez-nous.",c4_l:"Messagerie",c4_p:"Disponible sur demande — écrivez d'abord par e-mail.",
 foot_r:"Tous droits réservés."
 }},
 pt:{label:"Português",dir:"ltr",strings:{
-logo_sub:"Energia solar e armazenamento",nav_about:"Sobre nós",nav_products:"Produtos",nav_plan:"Plano 2027",nav_services:"Serviços",nav_partners:"Parceiros",nav_contact:"Contato",
+logo_sub:"Energia solar e armazenamento",nav_about:"Sobre nós",nav_products:"Produtos",nav_showcase:"Galeria",nav_plan:"Plano 2027",nav_services:"Serviços",nav_partners:"Parceiros",nav_contact:"Contato",
 hero_title:"Módulos solares e sistemas de armazenamento de energia",hero_sub:"Soluções integradas de energia fotovoltaica e armazenamento para a Ucrânia",cta_products:"Nossos produtos",cta_contact:"Fale conosco",
 hero_meta1:"📍 Kyiv · Odesa · Toda a Ucrânia",hero_meta2:"🏭 Produção local — prevista para 2027",
 about_h:"Sobre a empresa",about_sub:"Uma empresa registrada na Ucrânia que leva energia solar confiável e armazenamento às cidades e empresas ucranianas.",
@@ -491,12 +537,12 @@ serv3_h:"Serviço de garantia",serv3_p:"Suporte de garantia para módulos, inver
 serv4_h:"Suporte de manutenção",serv4_p:"Manutenção contínua e suporte de monitoramento para manter os sistemas funcionando.",
 serv5_h:"Fornecimento de peças",serv5_p:"Peças de reposição estocadas localmente, por meio de nossa loja principal e armazém.",
 serv6_h:"Loja principal + armazém",serv6_p:"O serviço se apoia em nossa loja principal e armazém local na região de Kyiv.",
-partners_h:"Procuramos parceiros locais",partners_p:"Procuramos parceiros locais na Ucrânia — distribuidores, instaladores, parceiros de engenharia e proprietários de projetos. Juntos, levaremos energia solar e armazenamento confiáveis às cidades e empresas da Ucrânia. Se tiver interesse em colaborar conosco, entre em contato.",contact_h:"Fale conosco",contact_sub:"Para consultas sobre módulos solares, sistemas de armazenamento ou projetos EPC, escreva-nos — respondemos em ucraniano ou inglês.",
+showcase_h:"Projetos e produtos",showcase_sub:"Usinas solares, equipamentos de armazenamento, produção e armazém — em fotos e vídeo.",video_cap:"Armazém e expedição",gal1:"Usina solar em telhado",gal2:"Solar em telhados residenciais",gal3:"Cobertura solar para carros",gal4:"Solar em telhado de fábrica",gal5:"Armazenamento em contêiner",gal6:"Comissionamento de armazenamento",gal7:"Armários de baterias",gal8:"Racks de armazenamento de energia",gal9:"Armazenamento pronto para envio",gal10:"Linha de produção de módulos",gal11:"Módulos na linha de produção",gal12:"Equipamento de soldagem",gal13:"Oficina de produção",gal14:"Controle de qualidade",gal15:"Armazém de produtos acabados",gal16:"Módulos solares",gal17:"Módulo solar",gal18:"Módulos embalados, prontos para envio",gal19:"Sistema de armazenamento de energia",partners_h:"Procuramos parceiros locais",partners_p:"Procuramos parceiros locais na Ucrânia — distribuidores, instaladores, parceiros de engenharia e proprietários de projetos. Juntos, levaremos energia solar e armazenamento confiáveis às cidades e empresas da Ucrânia. Se tiver interesse em colaborar conosco, entre em contato.",contact_h:"Fale conosco",contact_sub:"Para consultas sobre módulos solares, sistemas de armazenamento ou projetos EPC, escreva-nos — respondemos em ucraniano ou inglês.",
 c1_l:"Diretor Geral / CEO",c1_p:"Lianruixin Eurotrade Co., Ltd.",c2_l:"E-mail",c2_p:"A forma mais rápida de nos contatar.",c3_l:"Telefone",c3_p:"Ligue ou envie uma mensagem.",c4_l:"Mensagens",c4_p:"Disponível mediante solicitação — escreva primeiro por e-mail.",
 foot_r:"Todos os direitos reservados."
 }},
 ar:{label:"العربية",dir:"rtl",strings:{
-logo_sub:"الطاقة الشمسية وتخزين الطاقة",nav_about:"من نحن",nav_products:"المنتجات",nav_plan:"خطة 2027",nav_services:"الخدمات",nav_partners:"الشركاء",nav_contact:"اتصل بنا",
+logo_sub:"الطاقة الشمسية وتخزين الطاقة",nav_about:"من نحن",nav_products:"المنتجات",nav_showcase:"المعرض",nav_plan:"خطة 2027",nav_services:"الخدمات",nav_partners:"الشركاء",nav_contact:"اتصل بنا",
 hero_title:"وحدات الطاقة الشمسية وأنظمة تخزين الطاقة",hero_sub:"حلول متكاملة للطاقة الكهروضوئية وتخزين الطاقة في أوكرانيا",cta_products:"منتجاتنا",cta_contact:"اتصل بنا",
 hero_meta1:"📍 كييف · أوديسا · جميع أنحاء أوكرانيا",hero_meta2:"🏭 الإنتاج المحلي — مخطط لعام 2027",
 about_h:"عن الشركة",about_sub:"شركة مسجلة في أوكرانيا تقدم طاقة شمسية موثوقة وتخزين طاقة للمدن والشركات الأوكرانية.",
@@ -520,7 +566,7 @@ serv3_h:"خدمة الضمان",serv3_p:"دعم الضمان للوحدات وا
 serv4_h:"دعم الصيانة",serv4_p:"صيانة مستمرة ودعم مراقبة للحفاظ على عمل الأنظمة.",
 serv5_h:"توريد قطع الغيار",serv5_p:"قطع غيار مخزنة محلياً، من خلال متجرنا الرئيسي ومستودعنا.",
 serv6_h:"المتجر الرئيسي + المستودع",serv6_p:"تعتمد الخدمة على متجرنا الرئيسي ومستودعنا المحلي في منطقة كييف.",
-partners_h:"نبحث عن شركاء محليين",partners_p:"نبحث عن شركاء محليين في أوكرانيا — موزعين وشركات تركيب وشركاء هندسيين وأصحاب مشاريع. معًا نجلب الطاقة الشمسية وتخزين الطاقة الموثوقين إلى مدن أوكرانيا وشركاتها. إذا كنت مهتمًا بالتعاون معنا، تواصل معنا.",contact_h:"اتصل بنا",contact_sub:"للاستفسار عن وحدات الطاقة الشمسية أو أنظمة تخزين الطاقة أو مشاريع EPC، راسلنا — نرد باللغة الأوكرانية أو الإنجليزية.",
+showcase_h:"المشاريع والمنتجات",showcase_sub:"محطات الطاقة الشمسية ومعدات تخزين الطاقة والإنتاج والمستودعات — بالصور والفيديو.",video_cap:"المستودع والشحن",gal1:"محطة طاقة شمسية على السطح",gal2:"طاقة شمسية على أسطح المنازل",gal3:"مظلة سيارات شمسية",gal4:"طاقة شمسية على سطح المصنع",gal5:"تخزين طاقة في حاوية",gal6:"تشغيل معدات تخزين الطاقة",gal7:"خزائن البطاريات",gal8:"رفوف تخزين الطاقة",gal9:"معدات تخزين الطاقة جاهزة للشحن",gal10:"خط إنتاج الوحدات",gal11:"الوحدات على خط الإنتاج",gal12:"معدات اللحام",gal13:"ورشة الإنتاج",gal14:"فحص الجودة",gal15:"مستودع المنتجات الجاهزة",gal16:"الوحدات الشمسية",gal17:"وحدة شمسية",gal18:"وحدات معبأة جاهزة للشحن",gal19:"نظام تخزين الطاقة",partners_h:"نبحث عن شركاء محليين",partners_p:"نبحث عن شركاء محليين في أوكرانيا — موزعين وشركات تركيب وشركاء هندسيين وأصحاب مشاريع. معًا نجلب الطاقة الشمسية وتخزين الطاقة الموثوقين إلى مدن أوكرانيا وشركاتها. إذا كنت مهتمًا بالتعاون معنا، تواصل معنا.",contact_h:"اتصل بنا",contact_sub:"للاستفسار عن وحدات الطاقة الشمسية أو أنظمة تخزين الطاقة أو مشاريع EPC، راسلنا — نرد باللغة الأوكرانية أو الإنجليزية.",
 c1_l:"المدير العام / الرئيس التنفيذي",c1_p:"شركة ليانيويشين يوروتريد المحدودة",c2_l:"البريد الإلكتروني",c2_p:"أسرع طريقة للوصول إلينا.",c3_l:"الهاتف",c3_p:"اتصل بنا أو راسلنا.",c4_l:"المراسلة",c4_p:"متاحة عند الطلب — راسلنا بالبريد الإلكتروني أولاً.",
 foot_r:"جميع الحقوق محفوظة."
 }}
